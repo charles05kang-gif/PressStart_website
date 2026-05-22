@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style> body {font-family: Arial, sans-serif;} </style>
+
+    <style>
+    body {background-color: #1a0a00;} 
+      header {
+        background-color: #b84400;
+        padding: 16px 24px;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+
+      header h1 {
+        color: white;
+        font-size: 28px;
+        margin: 0;
+      }
+
+      header img {
+        width: 50px;
+        height: 50px;
+      }
+      .genre-section {
+        padding: 24px;
+      }
+
+      .genre-section h2 {
+        color: #ff6a00;
+        font-size: 22px;
+        margin-bottom: 12px;
+      }
+       .games-row {
+        display: flex;
+        gap: 24px;
+        flex-wrap: wrap;
+      }
+
+      .game-card {
+        display: inline-block;
+      }
+
+      .game-card img {
+        width: 360px;
+        height: auto;
+        display: block;
+      }
+       .game-card .title {
+        color: #ffcca0;
+        font-size: 16px;
+        margin-top: 6px;
+      }
+
+      .game-card .price {
+        color: #ffaa00;
+        font-size: 15px;
+        margin-top: 4px;
+        font-weight: bold;
+      }
+
+      /* Design for search bar */
+    .search-bar {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    }
+
+    .search-bar input {
+    padding: 8px 12px;
+    border-radius: 20px;
+    border: none;
+    font-size: 14px;
+    width: 200px;
+    outline: none;
+    }
+
+    .search-bar button {
+    padding: 8px 14px;
+    border-radius: 20px;
+    border: none;
+    background-color: #ff6a00;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    }
+    
+    /* Browse section */
+      .browse-section {
+    padding: 16px 24px;
+    background-color: #1a0a00;  /* to have space between browse and header */
+    margin-top: 16px;
+
+    }
+
+      .browse-section p {
+        color: white;
+        font-size: 13px;
+        margin: 0 0 10px 0;
+        letter-spacing: 1px;
+      }
+
+      .browse-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+      }
+
+      .browse-btn {
+        background: linear-gradient(to right, orange, #ffaa00);
+        color: white;
+        font-weight: bold;
+        font-size: 14px;
+        letter-spacing: 1px;
+        padding: 14px;
+        border: none;
+        cursor: pointer;
+        text-align: center;
+        border-radius: 4px;
+      }
+
+      .browse-btn:hover {
+        background: linear-gradient(to right, orange, yellow);
+      }
+
+        .buy-btn {
+        margin-top: 6px;
+        padding: 6px 16px;
+        background-color: #ff6a00;
+        color: white;
+        border: none;
+        border-radius: 4px;
+        font-size: 14px;
+        cursor: pointer;
+        }
+
+        .buy-btn:hover {
+        background-color: #e05500;
+        }
+
+        footer {
+        color: #ffcca0;
+        text-align: center;
+        padding: 32px 24px;
+        margin-top: 40px;
+    
+        }
+
+        footer h3 {
+        color: #ff6a00;
+        font-size: 30px;
+        margin-bottom: 10px;
+        }
+
+        footer p {
+        font-size: 20px;
+        color: #aa7755;
+        margin: 6px 0;
+        }
+    </style>
+
+  </head>
+  <body>
+
+    <header>
+      <img src="logo.jpg"/>
+      <h1>PRESS START</h1>
+      <div class="search-bar">
+    <input type="text" placeholder="Search games..."/>
+    <button>Search</button>
+  </div>
+    </header>
+
+    <!-- Browse Section -->
+    <div class="browse-section">
+      <p>START BROWSING</p>
+      <div class="browse-grid">
+        <button class="browse-btn" onclick="document.getElementById('action').scrollIntoView({behavior: 'smooth'})">ACTION</button>
+        <button class="browse-btn" onclick="document.getElementById('sim').scrollIntoView({behavior: 'smooth'})">SIMULATION</button>
+        <button class="browse-btn" onclick="document.getElementById('fps').scrollIntoView({behavior: 'smooth'})">FPS</button>
+  
+      </div>
+    </div>
+
+    <div class="genre-section" id = "action">
+      <h2>Action</h2>
+      <a href="silksong.html" class="game-link"></ahref>
+      <div class="game-card">
+        <img src="knightLogo.jpg" alt="Silksong"style="width: 360px; height: auto;">
+        <p class="title">Hollow Knight Silksong</p>
+        <p class="price">₱349</p>
+        <button class="buy-btn">Buy</button>
+      </div>
+      </a>
+      
+      <a href="shadow.html" class="game-link"></ahref>
+      <div class="game-card">
+          <img src="Shadow.png" alt="Colossi"/>
+          <p class="title">Shadow of the Colossus</p>
+          <p class="price">₱889</p>
+          <button class="buy-btn">Buy</button>
+        </div>
+      </a>
+
+      <a href="gaiden.html" class="game-link"></ahref>
+        <div class="game-card">
+        <img src="gaiden.png" alt="NinjaGaiden"/>
+        <p class="title">Ninja Gaiden II Black</p>
+        <p class="price">₱450</p>
+        <button class="buy-btn">Buy</button>
+        </div>
+        </a>
+
+        <a href="blood.html" class="game-link"></ahref>
+        <div class="game-card">
+        <img src="Blood.jpg" alt="Bloodborne"style="width: 355px; height: auto;">
+        <p class="title">Bloodborne</p>
+        <p class="price">₱399</p>
+        <button class="buy-btn">Buy</button>
+        </div>
+        </a>
+
+    </div>
+
+    <div class="genre-section" id = "sim">
+      <h2>Simulation</h2>
+
+        <a href="star.html" class="game-link"></ahref>
+        <div class="game-card">
+        <img src="stardew.jpg" alt="stardew"style="width: 355px; height: auto;">
+        <p class="title">Stardew Valley</p>
+        <p class="price">₱249</p>
+        <button class="buy-btn">Buy</button>
+      </div>
+      </a>
+
+        <a href="mine.html" class="game-link"></ahref>
+        <div class="game-card">
+        <img src="Mine.jpg" alt="Minecraft"style="width: 360px; height: auto;">
+        <p class="title">Minecraft</p>
+        <p class="price">Free</p>
+        <button class="buy-btn">Buy</button>
+      </div>
+      </a>
+
+        <a href="animal.html" class="game-link"></ahref>
+        <div class="game-card">
+        <img src="anim.jpg" alt="crossing"style="width: 360px; height: auto;">
+        <p class="title">Animal Crossing</p>
+        <p class="price">₱500</p>
+        <button class="buy-btn">Buy</button>
+      </div>
+      </a>
+
+      <a href="flight.html" class="game-link"></ahref>
+      <div class="game-card">
+        <img src="flight.jpg" alt="FlightSim"style="width: 355px; height: auto;">
+        <p class="title">Flight Simulator</p>
+        <p class="price">₱700</p>
+        <button class="buy-btn">Buy</button>
+      </div>
+      </a>
+    </div>
+
+    <div class="genre-section" id = "fps">
+      <h2>FPS</h2>
+      <a href="battle.html" class="game-link"></ahref>
+      <div class="game-card">
+        <img src="battle.jpg" alt="battlefield"style="width: 355px; height: auto;">
+        <p class="title">Battlefield 1</p>
+        <p class="price">₱920</p>
+        <button class="buy-btn">Buy</button>
+      </div>
+      </a>
+      
+      <a href="cod.html" class="game-link"></ahref>
+      <div class="game-card">
+        <img src="cold.jpg" alt="Coldwar"style="width: 355px; height: auto;">
+        <p class="title">Call of Duty Cold War</p>
+        <p class="price">₱1,200</p>
+        <button class="buy-btn">Buy</button>
+      </div>
+      </a>
+
+      <a href="fallout.html" class="game-link"></ahref>
+      <div class="game-card">
+        <img src="falloutnv.jpg" alt="fallout"style="width: 355px; height: auto;">
+        <p class="title">Fallout New Vegas</p>
+        <p class="price">₱860</p>
+        <button class="buy-btn">Buy</button>
+      </div>
+      </a>
+
+      <a href="metro.html" class="game-link"></ahref>
+      <div class="game-card">
+        <img src="metro.jpg" alt="fallout"style="width: 355px; height: auto;">
+        <p class="title">Metro Exodus</p>
+        <p class="price">₱1,560</p>
+        <button class="buy-btn">Buy</button>
+      </div>
+      </a>
+
+      <footer>
+      <h3>PRESS START</h3>
+
+      <p>Our website will serve as a comprehensive destination for gamers to discover, explore, and learn about video games. The platform that we are making aims to deliver an engaging and user-friendly experience for both casual and hardcore gamers.</p>
+      <p>© 2025 Press Start. All rights reserved.</p>
+      </footer>
+
+  </body>
+</html>
